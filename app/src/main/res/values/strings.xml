@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Telegram Guard</string>
+    <string name="accessibility_service_label">Telegram Search Blocker Service</string>
+    <string name="device_admin_description">Prevents unauthorized uninstallation of Telegram Guard while active.</string>
+</resources>
