@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
     android:description="@string/accessibility_service_label"
-    android:accessibilityEventTypes="typeWindowStateChanged|typeViewFocused|typeWindowContentChanged"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeViewFocused|typeWindowContentChanged|typeViewClicked|typeViewTextChanged"
     android:accessibilityFeedbackType="feedbackGeneric"
-    android:accessibilityFlags="flagReportViewIds|flagIncludeNotImportantViews"
+    android:accessibilityFlags="flagReportViewIds|flagIncludeNotImportantViews|flagRetrieveInteractiveWindows"
     android:canRetrieveWindowContent="true"
     android:packageNames="org.telegram.messenger"
     android:settingsActivity="com.example.MainActivity" />
